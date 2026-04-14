@@ -1,0 +1,28 @@
+<div class="consulta-container">
+    <form (ngSubmit)="buscarFuncionario()">
+      <label for="input-id">Informe a Matrícula (ID) do Funcionário:</label> 
+      <input
+        type="text"  id="input-id"
+        name="idBusca"
+        [(ngModel)]="idBusca"
+        class="input-id"
+        required
+      />
+      <button type="submit" class="btn-buscar">Buscar</button>
+    </form>
+  
+    <div *ngIf="funcionarioEncontrado" class="cliente-dados">
+      <h2>Dados do Funcionário</h2>
+      
+      <p><strong>Matrícula:</strong> {{ funcionarioEncontrado.id }}</p>
+      <p><strong>Nome:</strong> {{ funcionarioEncontrado.nome }}</p>
+      <p><strong>Cargo:</strong> {{ funcionarioEncontrado.cargo }}</p>
+      <p><strong>Email:</strong> {{ funcionarioEncontrado.email }}</p>
+      <p><strong>Telefone:</strong> {{ funcionarioEncontrado.telefone }}</p>
+      <p><strong>Salário:</strong> {{ funcionarioEncontrado.salario | currency:'BRL' }}</p>
+    </div>
+  
+    <div *ngIf="erroBusca" class="erro-busca">
+      {{ erroBusca }}
+    </div>
+</div>

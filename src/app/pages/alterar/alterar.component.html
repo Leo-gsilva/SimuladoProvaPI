@@ -1,0 +1,22 @@
+<form [formGroup]="form" (ngSubmit)="onSubmit()">
+  
+  <label>Matrícula:</label>
+  <input formControlName="id" type="text" readonly />
+  
+  <label>Nome:</label>
+  <input formControlName="nome" type="text" />
+
+  <label>Cargo:</label>
+  <input formControlName="cargo" type="text" />
+
+  <label>Email:</label>
+  <input formControlName="email" type="email" />
+
+  <label>Telefone:</label>
+  <input formControlName="telefone" type="text" />
+
+  <label>Salário:</label>
+  <input formControlName="salario" type="number" />
+
+  <button type="submit">Salvar Alterações</button>
+</form>

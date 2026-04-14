@@ -1,0 +1,30 @@
+<div class="content-container">
+    <table>
+      <thead>
+        <tr> 
+          <th>Matrícula</th> 
+          <th>Nome</th>
+          <th>Cargo</th>
+          <th>Telefone</th>
+          <th>Email</th>
+          <th>Salário</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (f of listaFuncionarios; track f.id){ <tr>
+          <td>{{ f.id }}</td>
+          <td>{{ f.nome }}</td>
+          <td>{{ f.cargo }}</td>
+          <td>{{ f.telefone }}</td>
+          <td>{{ f.email }}</td>
+          <td>{{ f.salario }}</td>
+          <td>
+            <button class="btn-editar" [routerLink]="['/alterar', f.id]">Editar</button>
+            <button class="btn-excluir" (click)="excluir(f.id!)">Excluir</button>
+          </td>
+        </tr>
+        }
+      </tbody>
+    </table>
+  </div>

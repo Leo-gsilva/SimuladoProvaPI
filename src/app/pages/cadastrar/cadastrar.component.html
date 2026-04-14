@@ -1,0 +1,25 @@
+<form class="form-container">
+    <label for="input-id">Matrícula (Será o ID)</label><br />
+    <input 
+        class="input-simples" 
+        id="input-id" 
+        name="id" 
+        type="text" 
+        [(ngModel)]="funcionario.id" /> <label for="input-nome">Nome</label><br />
+    <input class="input-simples" id="input-nome" name="nome" type="text" [(ngModel)]="funcionario.nome" />
+
+    <label for="input-cargo">Cargo</label><br />
+    <input class="input-simples" id="input-cargo" name="cargo" type="text" [(ngModel)]="funcionario.cargo" />
+
+    <label for="input-email">E-mail</label><br />
+    <input class="input-simples" id="input-email" name="email" type="email" [(ngModel)]="funcionario.email" />
+
+    <label for="input-telefone">Telefone</label><br />
+    <input class="input-simples" id="input-telefone" name="telefone" type="text" [(ngModel)]="funcionario.telefone" />
+
+    <label for="input-salario">Salário</label><br />
+    <input class="input-simples" id="input-salario" name="salario" type="number" [(ngModel)]="funcionario.salario" />
+
+    <hr>
+    <button type="button" class="input-submeter" (click)="submeter()">Finalizar Cadastro</button>
+</form>

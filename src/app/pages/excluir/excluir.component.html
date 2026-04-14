@@ -1,0 +1,14 @@
+<div class="excluir-container">
+    <form (ngSubmit)="excluirFuncionario()">
+      <label for="input-id">Informe a Matrícula (ID) para excluir:</label>
+      <input
+        type="text"  id="input-id"
+        name="idExcluir"
+        [(ngModel)]="idExcluir"
+        class="input-id"
+        required
+      />
+      <button type="submit" class="btn-excluir">Excluir</button>
+    </form>
+  
+    </div>

@@ -1,0 +1,29 @@
+{
+  "funcionarios": [
+    {
+      "id": "1",
+      "matricula": "A002",
+      "nome": "Leonardo",
+      "cargo": "Dev",
+      "email": "leo@mail.com",
+      "telefone": "119...",
+      "salario": "5000"
+    },
+    {
+      "id": "5",
+      "nome": "leov",
+      "cargo": "dev",
+      "email": "leonardosilva200610@gmail.com",
+      "telefone": "123951",
+      "salario": 2000
+    },
+    {
+      "id": "dsa",
+      "nome": "dsa",
+      "cargo": "dev",
+      "email": "leonardosilva200610@gmail.com",
+      "telefone": "123951",
+      "salario": 22312
+    }
+  ]
+}
